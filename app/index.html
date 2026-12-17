@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPI Reliability Lab | India payments analysis</title>
+<style>__CSS__</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to results</a>
+<header class="top">
+  <div class="shell masthead">
+    <a href="#" class="brand"><span class="brand-mark" aria-hidden="true">U</span> UPI Reliability Lab</a>
+    <nav aria-label="Dashboard sections">
+      <a href="#triage">Bank triage</a><a href="#trends">Trend &amp; drivers</a><a href="#methods">Methods</a>
+    </nav>
+  </div>
+  <div class="shell hero">
+    <p class="eyebrow">INDIA PAYMENTS · OPERATIONS ANALYTICS</p>
+    <h1>Which UPI failures should<br>teams investigate first?</h1>
+    <p>Separate technical failures from other declines, then compare the banks with the highest failure rate and the banks affecting the most payments.</p>
+    <p class="scope">NPCI remitter data <span aria-hidden="true">·</span> Dec 2024–Nov 2026 <span aria-hidden="true">·</span> Historical snapshot</p>
+  </div>
+</header>
+<main class="shell" id="main">
+  <section class="controls panel" aria-label="Dashboard filters">
+    <div class="filter">
+      <label for="month">Reporting month</label><select id="month"></select>
+    </div>
+    <div class="filter">
+      <label for="min-volume">Minimum monthly attempts</label>
+      <select id="min-volume"><option value="0">All reported banks</option><option value="10000000">10 million</option><option value="50000000">50 million</option><option value="100000000">100 million</option><option value="500000000">500 million</option></select>
+    </div>
+    <button class="action" id="export" type="button">Download filtered CSV</button>
+  </section>
+  <p class="feedback" id="scope-status" role="status"></p>
+  <div id="metrics" class="metrics" aria-label="Key metrics"></div>
+  <section class="panel feature" id="triage">
+    <header class="section-intro">
+      <p class="eyebrow">01 / PRIORITIZE</p><h2>High rate or high impact?</h2>
+      <p>Failure rate describes how often attempts fail. Estimated failures shows where an investigation could affect the most attempts.</p>
+    </header>
+    <div class="focus-pair" id="story"></div>
+    <div class="table-tools">
+      <div class="filter"><label for="search">Find a bank in the queue</label><input id="search" type="search" placeholder="Type a bank name"></div>
+      <div class="filter"><label for="sort">Rank banks by</label><select id="sort">
+        <option value="impact">Estimated technical failures</option><option value="rate">Technical failure rate</option><option value="watch">Repeated above 0.50%</option><option value="volume">Attempted payments</option>
+      </select></div>
+    </div>
+    <div class="scroll queue-scroll" tabindex="0" aria-label="Scrollable bank triage table"><table>
+      <caption class="sr-only">Filtered operations triage queue</caption>
+      <thead><tr><th scope="col">Bank</th><th scope="col">Attempts</th><th scope="col">Tech failure rate</th><th scope="col">Est. tech failures</th><th scope="col">Other declines</th><th scope="col">Months at ≥0.50%</th></tr></thead>
+      <tbody id="queue"></tbody>
+    </table></div>
+    <p class="note" id="queue-note"></p>
+  </section>
+  <section class="panel feature" id="trends">
+    <header class="section-intro">
+      <p class="eyebrow">02 / DIAGNOSE</p><h2>Did failure rates change, or did payment volume shift?</h2>
+      <p>The trend compares a bank with the observed cohort; the breakdown isolates the drivers between the two most recent months at your selected date.</p>
+    </header>
+    <div class="diagnostics">
+      <div class="inset">
+        <div class="filter"><label for="bank">Bank trend</label><select id="bank"></select></div>
+        <div id="chart"></div><p class="note" id="chart-note"></p>
+        <details class="trend-data"><summary>Read trend as a table</summary><div class="scroll" tabindex="0" aria-label="Scrollable trend table" id="trend-table"></div></details>
+      </div>
+      <div class="inset"><h3>What moved the cohort rate?</h3><p id="driver-intro" class="note"></p><div id="drivers"></div><p class="note">1 basis point (bp) = 0.01 percentage point. A negative value means the rate fell.</p></div>
+    </div>
+  </section>
+  <section class="panel feature" id="scenario">
+    <header class="section-intro">
+      <p class="eyebrow">03 / SIZE AN OPPORTUNITY</p><h2>What if technical failures fell?</h2>
+      <p>For the selected bank and month, estimate how many technical declines would be avoided if its failure rate fell, with the number of attempts held steady.</p>
+    </header>
+    <div class="scenario">
+      <div><div class="slider-title"><label for="reduction">Relative reduction in technical failures</label><output for="reduction" id="reduction-label"></output></div>
+      <input type="range" min="0" max="75" step="5" value="25" id="reduction"><p class="note" id="scenario-bank"></p></div>
+      <div class="result"><small>EST. FEWER TECHNICAL FAILURES</small><strong id="scenario-count"></strong><span id="scenario-rate"></span></div>
+    </div>
+    <p class="note">This is a scenario, not a forecast. It does not assume avoided declines become completed payments or represent lost revenue.</p>
+  </section>
+  <section class="panel feature" id="methods">
+    <header class="section-intro"><p class="eyebrow">04 / VERIFY</p><h2>What this analysis can and can’t say</h2></header>
+    <div class="method-grid">
+      <article><h3>What was measured</h3><p>Outgoing UPI payment attempts reported for the banks in the November 2026 Top 50 remitter list, traced back 24 months where available. This is not an all-India failure rate or a ranking of all banks and apps.</p></article>
+      <article><h3>Not all declines are technical</h3><p>Technical declines include processing or network failures that can arise on bank or NPCI systems. Other declines include issues such as insufficient funds or limits. Neither measure establishes fault, fraud or final customer loss.</p></article>
+      <article><h3>Missing is not zero</h3><p id="coverage"></p><p>A rate of 0.00% is rounded; it does not prove there were no failures. Estimated counts inherit the source rounding.</p></article>
+      <article><h3>Source and refresh</h3><p><a href="https://www.npci.org.in/what-we-do/upi/upi-ecosystem-statistics">NPCI ecosystem statistics</a>, via the attributed <a href="https://payments.report/upi/banks">Payments Report</a> archive (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The archive compiles the historical files. This project is offline and does not monitor live outages.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="shell footer">UPI Reliability Lab <span>Independent analysis · Not affiliated with NPCI or any bank</span></footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>__JS__</script>
+</body>
+</html>
