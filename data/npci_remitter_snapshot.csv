@@ -1,0 +1,1151 @@
+bank_id,bank,month,volume,approved_pct,business_decline_pct,technical_decline_pct,volume_rank,source_url
+airtel-payments-bank,Airtel Payments Bank Limited,2024-12,521020000,87.15,12.67,0.18,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-01,553220000,85.84,13.72,0.45,11,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-02,494580000,79.75,17.84,2.41,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-03,569690000,84.31,15.38,0.31,13,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-04,567670000,83.13,16.41,0.46,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-05,573790000,86.66,12.92,0.42,13,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-06,569330000,87.08,12.52,0.4,13,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-07,615750000,85.84,14.06,0.11,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-08,637230000,85.83,14.05,0.12,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-09,626600000,84.66,15.11,0.23,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-10,671920000,83.17,16.77,0.06,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-11,655900000,81.72,18.05,0.23,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2025-12,713930000,80.83,18.93,0.24,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-01,738090000,78.94,20.89,0.18,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-02,680620000,77.78,21.97,0.25,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-03,787256374,76.37,23.4,0.23,11,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-04,772450000,74.38,25.28,0.34,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-05,771760000,73.99,25.73,0.28,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-06,743425714,73.99,25.85,0.17,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-07,789121996,72.56,26.97,0.47,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-08,804875344,73.3,26.58,0.12,12,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-09,759542564,76.66,23.2,0.14,13,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-10,736655641,80.64,19.26,0.09,13,https://payments.report/data/banks/airtel-payments-bank.json
+airtel-payments-bank,Airtel Payments Bank Limited,2026-11,736650178,79.5,20.35,0.15,13,https://payments.report/data/banks/airtel-payments-bank.json
+au-small-finance-bank,AU Small Finance Bank,2024-12,74620000,85.93,13.75,0.32,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-01,69840000,86.6,12.25,1.15,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-02,67040000,86.79,12.78,0.43,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-03,75730000,87.32,12.67,0.0,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-04,73950000,87.39,12.34,0.27,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-05,73850000,90.28,9.43,0.29,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-06,72910000,90.35,9.61,0.04,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-07,77710000,89.21,10.11,0.68,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-08,79260000,88.14,9.53,2.33,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-09,77160000,89.48,9.86,0.66,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-10,82210000,87.77,10.42,1.81,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-11,79930000,88.12,10.93,0.95,29,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2025-12,85250000,88.18,11.66,0.16,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-01,87170000,87.32,12.12,0.56,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-02,81880000,88.0,12.0,0.0,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-03,92457464,87.14,12.76,0.1,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-04,89990000,86.59,12.79,0.62,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-05,95590000,86.14,13.66,0.2,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-06,94612754,86.13,13.65,0.23,30,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-07,100425014,85.69,14.09,0.22,31,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-08,104430043,85.48,14.44,0.08,31,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-09,102828935,85.35,14.49,0.15,31,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-10,110441152,84.43,15.5,0.08,31,https://payments.report/data/banks/au-small-finance-bank.json
+au-small-finance-bank,AU Small Finance Bank,2026-11,106651394,84.37,15.37,0.26,31,https://payments.report/data/banks/au-small-finance-bank.json
+axis-bank,Axis Bank Ltd.,2024-12,810010000,93.8,6.17,0.03,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-01,821680000,93.47,6.51,0.02,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-02,774800000,93.21,6.78,0.02,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-03,883530000,93.52,6.45,0.03,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-04,837820000,93.69,6.3,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-05,852600000,94.85,5.15,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-06,834650000,94.52,5.12,0.36,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-07,875500000,94.64,5.33,0.04,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-08,902870000,94.96,5.03,0.02,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-09,902480000,94.95,5.04,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-10,954460000,94.92,5.08,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-11,989220000,94.98,5.02,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2025-12,1107120000,94.87,5.12,0.01,6,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-01,1016490000,94.22,5.78,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-02,934110000,94.09,5.91,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-03,1029581187,93.65,6.35,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-04,1017310000,93.64,6.36,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-05,1056950000,93.43,6.56,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-06,1027167249,93.24,6.75,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-07,1056594416,92.94,7.05,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-08,1071072905,92.81,7.19,0.0,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-09,1051698361,92.7,7.29,0.01,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-10,1131923114,92.39,7.58,0.03,8,https://payments.report/data/banks/axis-bank.json
+axis-bank,Axis Bank Ltd.,2026-11,1143170211,92.72,7.27,0.01,8,https://payments.report/data/banks/axis-bank.json
+bandhan-bank,Bandhan Bank Limited,2024-12,76610000,92.36,5.3,2.34,27,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-01,78530000,92.71,5.28,2.01,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-02,74750000,92.93,5.02,2.05,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-03,82990000,92.36,5.16,2.48,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-04,82440000,93.75,5.62,0.64,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-05,86690000,94.47,5.29,0.24,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-06,84890000,94.23,5.28,0.49,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-07,90180000,93.92,5.41,0.67,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-08,92440000,94.48,5.37,0.15,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-09,91720000,94.77,4.91,0.32,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-10,94160000,94.98,4.68,0.34,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-11,92910000,94.34,4.54,1.12,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2025-12,97470000,95.42,4.58,0.0,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-01,99040000,95.22,4.49,0.29,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-02,92430000,94.94,4.8,0.25,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-03,102106658,94.77,4.5,0.74,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-04,100260000,94.9,4.67,0.42,29,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-05,101980000,93.76,5.3,0.93,29,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-06,100634139,94.25,5.58,0.17,29,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-07,107123257,93.41,6.2,0.4,28,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-08,110416792,92.71,6.7,0.59,29,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-09,108762956,93.31,6.57,0.12,30,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-10,115812212,93.44,6.5,0.07,30,https://payments.report/data/banks/bandhan-bank.json
+bandhan-bank,Bandhan Bank Limited,2026-11,112261206,92.8,7.03,0.17,30,https://payments.report/data/banks/bandhan-bank.json
+bank-of-baroda,Bank of Baroda,2024-12,1125930000,91.71,8.19,0.1,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-01,1159990000,91.22,8.5,0.28,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-02,1107470000,90.78,9.16,0.06,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-03,1270600000,89.47,10.5,0.03,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-04,1243190000,89.74,10.25,0.01,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-05,1262840000,91.27,8.64,0.09,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-06,1239110000,91.09,8.88,0.03,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-07,1328010000,90.7,9.08,0.22,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-08,1369530000,91.44,8.5,0.05,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-09,1356340000,91.15,8.73,0.13,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-10,1438020000,91.21,8.75,0.04,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-11,1420100000,90.48,9.41,0.11,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2025-12,1514500000,89.57,10.32,0.11,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-01,1542140000,89.46,10.53,0.01,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-02,1460030000,89.37,10.62,0.01,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-03,1649225108,88.67,11.23,0.1,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-04,1638530000,88.32,11.62,0.06,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-05,1713530000,87.84,12.09,0.07,3,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-06,1693240002,86.69,12.73,0.59,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-07,1774429220,85.83,13.95,0.22,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-08,1831426252,86.18,13.79,0.04,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-09,1791122983,86.22,13.74,0.04,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-10,1902874493,85.54,14.14,0.32,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-baroda,Bank of Baroda,2026-11,1844584949,84.91,14.52,0.57,2,https://payments.report/data/banks/bank-of-baroda.json
+bank-of-india,Bank of India,2024-12,540440000,93.08,6.82,0.11,10,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-01,556220000,92.58,7.05,0.37,10,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-02,524430000,92.0,7.17,0.83,10,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-03,595310000,92.34,7.08,0.58,10,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-04,578050000,91.29,7.79,0.92,11,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-05,587210000,92.56,6.44,0.99,11,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-06,570580000,92.87,5.83,1.3,12,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-07,606190000,91.22,6.34,2.44,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-08,605100000,88.96,6.72,4.32,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-09,603940000,93.55,6.26,0.19,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-10,642990000,93.23,6.46,0.31,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-11,637790000,92.42,6.92,0.66,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2025-12,675440000,92.49,7.29,0.22,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-01,687390000,92.22,7.73,0.05,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-02,644120000,91.74,7.69,0.57,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-03,725983080,91.28,8.26,0.46,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-04,712520000,91.33,8.63,0.04,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-05,749480000,91.15,8.8,0.05,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-06,736014357,90.73,8.96,0.31,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-07,764090044,89.98,9.34,0.68,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-08,791934482,90.62,9.26,0.12,13,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-09,779967266,90.02,9.74,0.24,12,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-10,837779753,89.54,10.12,0.34,12,https://payments.report/data/banks/bank-of-india.json
+bank-of-india,Bank of India,2026-11,816410276,89.6,10.28,0.12,12,https://payments.report/data/banks/bank-of-india.json
+bank-of-maharashtra,Bank of Maharashtra,2024-12,188420000,92.05,7.48,0.48,18,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-01,194890000,92.3,7.61,0.09,18,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-02,183070000,92.04,7.47,0.5,18,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-03,208610000,92.52,7.31,0.17,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-04,205330000,92.15,7.8,0.05,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-05,204660000,93.47,6.36,0.18,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-06,200610000,93.59,6.38,0.03,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-07,213670000,93.27,6.6,0.13,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-08,218970000,93.57,6.37,0.06,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-09,213370000,93.2,6.49,0.3,20,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-10,230930000,93.5,6.37,0.13,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-11,228310000,93.27,6.65,0.08,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2025-12,241410000,92.5,7.23,0.27,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-01,246230000,92.49,7.5,0.01,18,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-02,229720000,92.28,7.71,0.01,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-03,260314710,91.57,8.15,0.28,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-04,259610000,90.76,9.09,0.15,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-05,263890000,90.82,8.87,0.31,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-06,258364603,90.7,8.96,0.33,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-07,263628283,89.71,10.27,0.02,20,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-08,274233912,90.49,9.45,0.06,20,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-09,271541507,90.53,9.44,0.04,20,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-10,296088954,89.76,10.2,0.04,19,https://payments.report/data/banks/bank-of-maharashtra.json
+bank-of-maharashtra,Bank of Maharashtra,2026-11,281415181,90.05,9.94,0.01,20,https://payments.report/data/banks/bank-of-maharashtra.json
+baroda-u-p-bank,Baroda U.P. Bank,2024-12,33150000,91.84,6.86,1.29,37,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-01,35830000,90.54,6.23,3.23,37,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-02,35450000,92.12,6.03,1.84,37,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-03,43220000,90.27,7.22,2.51,37,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-04,43040000,91.8,6.8,1.4,36,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-05,45690000,91.48,6.48,2.04,36,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-06,44190000,93.21,5.56,1.23,36,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-07,48240000,92.71,5.61,1.68,36,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-08,53780000,87.67,4.69,7.63,36,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2025-09,54020000,85.15,4.64,10.22,35,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-02,75300000,88.41,4.33,7.26,32,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-03,90103521,84.79,5.05,10.17,31,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-04,85890000,91.18,5.48,3.33,31,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-05,92520000,89.42,5.67,4.91,31,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-06,93809838,89.93,6.43,3.65,31,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-07,101399010,90.17,7.88,1.95,30,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-08,109671881,88.6,8.96,2.44,30,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-09,110702680,87.92,10.46,1.62,29,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-10,121559797,87.12,10.61,2.27,28,https://payments.report/data/banks/baroda-u-p-bank.json
+baroda-u-p-bank,Baroda U.P. Bank,2026-11,123736377,87.91,9.56,2.52,28,https://payments.report/data/banks/baroda-u-p-bank.json
+canara-bank,Canara Bank,2024-12,818650000,91.7,7.62,0.68,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-01,835680000,91.83,7.8,0.37,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-02,799210000,90.86,8.7,0.44,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-03,901110000,91.83,8.04,0.13,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-04,876590000,91.88,7.97,0.14,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-05,903210000,93.09,6.84,0.07,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-06,889370000,92.85,6.83,0.32,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-07,942670000,92.65,7.11,0.24,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-08,970630000,92.73,6.92,0.36,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-09,962600000,92.52,7.19,0.28,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-10,1014040000,92.52,7.42,0.06,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-11,1012470000,91.63,7.7,0.67,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2025-12,1076870000,90.95,8.24,0.8,7,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-01,1093770000,90.83,8.63,0.55,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-02,1029340000,91.63,8.22,0.15,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-03,1160953035,91.33,8.49,0.19,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-04,1152590000,91.22,8.52,0.26,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-05,1205080000,90.95,8.95,0.09,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-06,1184479474,90.72,9.12,0.15,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-07,1251608031,90.48,9.28,0.24,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-08,1282886433,90.23,9.12,0.65,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-09,1265752199,90.49,9.23,0.28,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-10,1343571997,90.44,9.4,0.16,6,https://payments.report/data/banks/canara-bank.json
+canara-bank,Canara Bank,2026-11,1312898464,90.22,9.32,0.47,6,https://payments.report/data/banks/canara-bank.json
+central-bank-of-india,Central Bank of India,2024-12,244520000,85.92,13.64,0.43,16,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-01,246280000,85.69,13.46,0.85,16,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-02,234960000,85.99,13.49,0.52,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-03,266980000,86.15,13.55,0.3,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-04,260390000,85.82,13.54,0.64,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-05,265240000,88.88,10.6,0.52,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-06,265570000,91.64,7.94,0.42,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-07,292200000,91.16,8.03,0.81,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-08,307770000,91.12,7.81,1.08,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-09,311910000,91.34,7.99,0.66,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-10,333630000,90.91,8.58,0.51,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-11,334490000,90.4,8.67,0.93,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2025-12,361510000,89.74,9.46,0.81,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-01,373550000,89.66,10.06,0.28,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-02,357010000,88.96,10.24,0.8,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-03,409495659,88.5,10.61,0.89,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-04,408620000,87.14,11.47,1.39,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-05,429900000,86.54,11.91,1.54,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-06,427367109,87.59,11.73,0.68,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-07,453774908,86.12,12.25,1.63,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-08,478279993,84.06,13.6,2.34,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-09,472281460,86.58,13.08,0.34,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-10,513019335,86.53,13.15,0.32,15,https://payments.report/data/banks/central-bank-of-india.json
+central-bank-of-india,Central Bank of India,2026-11,503154934,86.23,13.21,0.56,15,https://payments.report/data/banks/central-bank-of-india.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-01,43440000,89.52,9.69,0.8,42,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-02,41700000,86.75,11.64,1.61,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-03,49652633,84.05,14.76,1.2,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-04,48580000,86.3,12.67,1.03,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-05,50140000,88.36,11.0,0.64,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-06,51035245,88.65,11.22,0.14,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-07,55300059,88.44,11.45,0.11,43,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-08,57575597,89.33,10.5,0.16,42,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-09,55806254,88.35,11.06,0.58,42,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-10,59568049,88.17,11.63,0.2,42,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+chaitanya-godavari-grameena-bank,Chaitanya Godavari Grameena Bank,2026-11,58054971,88.13,11.64,0.23,42,https://payments.report/data/banks/chaitanya-godavari-grameena-bank.json
+city-union-bank,City Union Bank,2024-12,48890000,92.29,7.58,0.13,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-01,49760000,91.73,8.11,0.16,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-02,48240000,91.53,8.33,0.13,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-03,54120000,90.75,9.13,0.12,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-04,52190000,90.55,9.18,0.27,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-05,53560000,92.11,7.72,0.17,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-06,52890000,92.2,7.59,0.2,32,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-07,56650000,92.3,7.56,0.14,33,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-08,57260000,92.59,7.3,0.11,33,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-09,56060000,92.58,7.27,0.15,33,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-10,57970000,92.33,7.51,0.16,35,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-11,57730000,92.19,7.72,0.08,35,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2025-12,61250000,91.82,8.11,0.07,36,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-01,60030000,91.53,8.42,0.05,36,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-02,57070000,91.46,8.34,0.2,38,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-03,62469926,90.59,9.03,0.38,39,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-04,60880000,91.38,8.35,0.27,40,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-05,63650000,91.5,8.45,0.05,39,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-06,63419171,91.38,8.42,0.2,39,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-07,67169037,91.24,8.59,0.17,39,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-08,67953163,91.23,8.7,0.07,40,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-09,66381132,91.18,8.69,0.13,41,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-10,69170452,90.71,9.07,0.22,41,https://payments.report/data/banks/city-union-bank.json
+city-union-bank,City Union Bank,2026-11,65960313,90.6,9.22,0.18,41,https://payments.report/data/banks/city-union-bank.json
+dbs-bank-india,Dbs Bank India Limited,2024-12,30610000,92.52,7.38,0.1,40,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-01,30850000,92.01,7.92,0.07,42,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-02,28750000,92.2,7.75,0.05,44,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-03,32090000,91.95,8.04,0.01,44,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-04,31440000,91.81,8.18,0.01,44,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-05,31690000,93.36,6.53,0.12,45,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-06,30550000,93.29,6.52,0.19,45,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-07,31810000,93.09,6.76,0.15,45,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-08,31370000,92.08,6.44,1.48,46,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-09,30330000,93.33,6.61,0.07,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-10,31380000,92.84,7.15,0.01,46,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-11,30930000,92.4,7.47,0.13,47,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2025-12,32420000,91.93,8.02,0.05,47,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-01,31990000,91.47,8.45,0.08,46,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-02,29900000,91.17,8.61,0.22,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-03,33048893,90.82,9.08,0.1,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-04,31890000,91.08,8.72,0.2,47,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-05,32610000,90.71,9.21,0.08,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-06,31843977,90.61,9.33,0.05,47,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-07,32914432,90.27,9.53,0.19,47,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-08,33149834,90.28,9.56,0.16,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-09,32052230,90.62,9.22,0.15,48,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-10,33337079,90.72,9.06,0.22,49,https://payments.report/data/banks/dbs-bank-india.json
+dbs-bank-india,Dbs Bank India Limited,2026-11,31704095,89.95,9.84,0.21,49,https://payments.report/data/banks/dbs-bank-india.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2024-12,32910000,91.17,8.77,0.06,38,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-01,31070000,90.38,9.51,0.1,41,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-02,28490000,89.74,9.72,0.54,46,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-03,31500000,90.2,9.43,0.37,46,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-04,30390000,90.12,9.44,0.44,46,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-05,30470000,91.32,8.47,0.21,46,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-06,28870000,91.34,8.66,0.0,47,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-07,30070000,91.14,8.86,0.01,47,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-08,29430000,91.02,8.64,0.33,48,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-10,29100000,91.05,8.67,0.28,48,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-11,28070000,90.71,9.09,0.2,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2025-12,29610000,90.25,9.74,0.01,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-01,29410000,89.89,10.09,0.02,48,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-02,27510000,89.61,10.37,0.02,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-03,30518885,88.84,11.07,0.09,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-04,29770000,88.92,11.02,0.06,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-05,30790000,88.2,11.48,0.32,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-06,29992092,87.82,11.73,0.45,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-07,30911022,87.97,11.95,0.08,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-08,31340191,86.76,13.02,0.21,49,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-09,30403002,86.69,13.1,0.21,50,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-10,31902453,86.52,13.23,0.25,50,https://payments.report/data/banks/equitas-small-finance-bank.json
+equitas-small-finance-bank,Equitas Small Finance Bank,2026-11,30430525,85.1,13.42,1.48,50,https://payments.report/data/banks/equitas-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2024-12,29550000,95.4,4.57,0.03,42,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-01,30150000,95.22,4.46,0.31,43,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-02,28790000,94.28,4.15,1.57,43,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-03,31850000,91.5,4.25,4.26,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-04,30460000,94.78,5.17,0.05,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-05,32020000,95.76,4.06,0.19,44,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-06,31540000,95.88,4.02,0.1,44,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-07,33380000,95.7,4.26,0.04,43,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-08,34960000,95.92,4.01,0.08,41,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-09,34030000,95.8,4.06,0.14,43,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-10,35020000,95.61,4.16,0.23,43,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-11,34850000,95.3,4.07,0.64,44,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2025-12,36950000,95.86,3.85,0.3,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-01,37020000,95.45,3.92,0.63,44,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-02,34110000,96.13,3.61,0.26,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-03,38082592,95.77,3.54,0.69,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-04,36720000,94.62,3.69,1.69,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-05,38360000,95.1,3.4,1.5,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-06,37648875,94.55,3.42,2.03,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-07,38877461,94.59,4.53,0.88,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-08,41092940,90.6,8.63,0.77,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-09,38777655,94.93,3.47,1.6,45,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-10,36421744,94.96,3.97,1.06,46,https://payments.report/data/banks/esaf-small-finance-bank.json
+esaf-small-finance-bank,ESAF Small Finance Bank Ltd,2026-11,36341154,95.17,4.05,0.78,46,https://payments.report/data/banks/esaf-small-finance-bank.json
+federal-bank,Federal Bank Ltd.,2024-12,245260000,91.87,8.07,0.06,15,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-01,250010000,91.29,8.47,0.24,15,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-02,234230000,91.54,8.32,0.14,16,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-03,256340000,91.49,8.46,0.05,16,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-04,245910000,91.5,8.49,0.0,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-05,251180000,93.02,6.87,0.11,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-06,242100000,93.38,6.6,0.02,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-07,257370000,93.18,6.71,0.11,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-08,266430000,93.11,6.3,0.59,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-09,259320000,93.47,6.48,0.05,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-10,273160000,93.13,6.84,0.04,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-11,270160000,92.86,7.11,0.03,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2025-12,287320000,92.27,7.62,0.11,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-01,290330000,92.04,7.93,0.03,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-02,266980000,91.74,8.19,0.07,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-03,293371558,91.03,8.88,0.09,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-04,288290000,90.93,9.02,0.05,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-05,300980000,90.58,9.38,0.04,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-06,291749166,89.92,10.04,0.03,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-07,305659650,89.93,9.98,0.09,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-08,312603681,89.64,9.8,0.55,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-09,309406733,89.91,9.96,0.13,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-10,320441963,89.38,10.58,0.04,17,https://payments.report/data/banks/federal-bank.json
+federal-bank,Federal Bank Ltd.,2026-11,310034107,89.0,10.97,0.03,17,https://payments.report/data/banks/federal-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2024-12,175750000,92.78,7.14,0.08,21,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-01,185400000,91.8,8.05,0.14,21,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-02,182030000,89.88,9.89,0.22,19,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-03,214850000,87.62,12.18,0.21,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-04,209140000,86.54,13.35,0.1,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-05,213850000,88.43,11.33,0.23,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-06,209270000,87.38,11.74,0.88,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-07,223000000,86.83,12.53,0.64,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-08,237470000,86.17,12.42,1.42,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-09,231130000,85.06,13.61,1.32,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-10,248520000,83.26,14.88,1.86,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-11,242830000,81.31,17.35,1.34,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2025-12,257610000,81.75,17.75,0.51,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-01,229080000,78.32,20.92,0.77,20,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-02,236380000,78.72,21.22,0.06,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-03,275215682,77.87,22.07,0.06,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-04,268500000,77.64,22.14,0.22,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-05,286370000,76.41,23.09,0.5,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-06,279669230,76.13,23.33,0.54,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-07,294376352,76.13,23.64,0.23,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-08,303469763,76.37,23.28,0.35,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-09,291374119,75.57,24.26,0.17,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-10,306051212,76.36,23.47,0.18,18,https://payments.report/data/banks/fino-payments-bank.json
+fino-payments-bank,Fino Payments Bank Ltd.,2026-11,300885934,76.3,23.55,0.15,18,https://payments.report/data/banks/fino-payments-bank.json
+hdfc-bank,HDFC Bank Ltd.,2024-12,1403460000,93.89,6.02,0.09,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-01,1419330000,93.64,6.28,0.08,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-02,1335840000,93.74,6.2,0.06,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-03,1513140000,93.98,6.0,0.02,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-04,1471200000,94.26,5.74,0.0,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-05,1512370000,95.02,4.86,0.12,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-06,1472040000,95.3,4.62,0.08,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-07,1543980000,95.16,4.76,0.08,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-08,1581090000,95.37,4.63,0.01,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-09,1536130000,95.06,4.94,0.01,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-10,1638910000,95.09,4.89,0.02,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-11,1587840000,94.88,5.1,0.02,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2025-12,1654300000,94.3,5.67,0.03,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-01,1651170000,94.08,5.87,0.05,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-02,1525330000,94.07,5.84,0.09,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-03,1703530769,93.73,6.27,0.0,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-04,1669790000,93.68,6.28,0.05,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-05,1735660000,93.43,6.55,0.02,2,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-06,1674906366,93.23,6.76,0.01,3,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-07,1737216436,93.0,6.99,0.01,3,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-08,1786328061,93.07,6.93,0.0,3,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-09,1737562805,93.07,6.92,0.01,3,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-10,1858703536,92.66,7.31,0.03,3,https://payments.report/data/banks/hdfc-bank.json
+hdfc-bank,HDFC Bank Ltd.,2026-11,1781502754,92.2,7.76,0.04,3,https://payments.report/data/banks/hdfc-bank.json
+icici-bank,ICICI Bank Ltd.,2024-12,700670000,95.17,4.72,0.11,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-01,692710000,94.98,4.96,0.06,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-02,646140000,94.86,5.08,0.06,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-03,730290000,95.15,4.72,0.13,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-04,697480000,95.29,4.68,0.03,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-05,713350000,96.15,3.84,0.01,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-06,696880000,96.24,3.74,0.03,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-07,735990000,96.08,3.89,0.02,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-08,752780000,95.66,3.82,0.52,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-09,730110000,95.92,4.07,0.01,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-10,769720000,95.94,4.05,0.01,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-11,743570000,95.93,3.98,0.09,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2025-12,777480000,95.74,4.2,0.05,9,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-01,764260000,95.29,4.3,0.4,10,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-02,691150000,95.5,4.5,0.0,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-03,768313742,95.27,4.57,0.16,12,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-04,775630000,95.61,4.39,0.0,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-05,795410000,95.4,4.58,0.02,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-06,766108421,95.22,4.74,0.04,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-07,794711223,94.95,4.88,0.17,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-08,829389043,95.14,4.83,0.03,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-09,801389214,94.41,4.87,0.73,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-10,858310269,94.94,5.05,0.01,11,https://payments.report/data/banks/icici-bank.json
+icici-bank,ICICI Bank Ltd.,2026-11,864312468,94.95,4.91,0.14,11,https://payments.report/data/banks/icici-bank.json
+idbi-bank,IDBI Bank Ltd.,2024-12,186200000,92.96,6.78,0.26,19,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-01,188220000,92.26,7.49,0.25,20,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-02,177380000,92.32,7.34,0.34,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-03,200780000,92.76,7.23,0.01,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-04,195970000,92.72,7.12,0.15,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-05,199110000,93.43,6.1,0.47,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-06,193910000,93.65,6.08,0.27,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-07,204290000,93.45,6.33,0.22,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-08,206690000,92.78,6.38,0.83,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-09,201570000,93.14,6.35,0.51,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-10,210680000,93.7,5.93,0.37,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-11,205900000,93.76,6.1,0.14,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2025-12,216210000,92.87,6.73,0.4,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-01,218900000,92.87,6.98,0.15,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-02,203740000,92.83,7.17,0.0,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-03,228487287,91.81,7.65,0.54,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-04,226760000,91.74,8.15,0.11,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-05,234770000,90.84,8.39,0.77,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-06,229432473,91.3,8.55,0.15,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-07,235994380,89.98,9.18,0.85,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-08,243236917,90.59,9.21,0.19,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-09,235714613,89.86,9.45,0.69,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-10,253031740,89.87,9.65,0.48,21,https://payments.report/data/banks/idbi-bank.json
+idbi-bank,IDBI Bank Ltd.,2026-11,243263049,89.57,9.94,0.5,21,https://payments.report/data/banks/idbi-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2024-12,100590000,90.89,9.08,0.03,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-01,104470000,90.66,9.31,0.03,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-02,99480000,90.73,9.24,0.02,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-03,112680000,91.2,8.8,0.0,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-04,111750000,91.64,8.35,0.01,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-05,113060000,93.44,6.51,0.05,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-06,112340000,93.54,6.32,0.14,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-07,118940000,93.26,6.55,0.18,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-08,120470000,93.64,6.28,0.08,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-09,114400000,93.3,6.67,0.03,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-10,121180000,92.94,6.95,0.12,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-11,121410000,92.87,7.08,0.05,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2025-12,126760000,92.29,7.68,0.03,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-01,131030000,92.19,7.78,0.02,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-02,143480000,92.82,6.77,0.42,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-03,163657891,92.92,7.05,0.03,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-04,143990000,91.88,8.08,0.04,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-05,167070000,92.45,7.53,0.03,25,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-06,164314539,92.53,7.42,0.05,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-07,178365633,92.65,7.3,0.05,24,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-08,180558173,92.63,7.34,0.03,23,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-09,183924614,92.82,7.13,0.05,23,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-10,205328271,92.73,7.19,0.08,23,https://payments.report/data/banks/idfc-first-bank.json
+idfc-first-bank,IDFC Bank Ltd.,2026-11,153848266,90.45,9.38,0.17,25,https://payments.report/data/banks/idfc-first-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2024-12,459830000,82.62,13.15,4.22,13,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-01,496430000,83.69,14.8,1.51,13,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-02,488270000,84.83,14.04,1.13,13,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-03,570540000,86.13,13.54,0.33,12,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-04,554680000,86.07,13.73,0.21,13,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-05,576100000,89.08,10.71,0.21,12,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-06,580380000,88.95,10.65,0.41,11,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-07,637610000,88.72,11.16,0.12,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-08,674590000,87.92,11.15,0.93,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-09,657460000,85.38,13.18,1.44,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-10,712410000,85.72,13.54,0.74,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-11,722110000,85.09,14.21,0.7,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2025-12,770880000,84.39,14.98,0.63,10,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-01,832710000,82.08,17.28,0.64,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-02,769030000,82.05,17.36,0.59,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-03,884144019,83.0,16.81,0.19,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-04,869560000,81.68,17.57,0.76,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-05,895960000,81.48,18.1,0.42,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-06,880551806,82.0,17.95,0.06,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-07,923913461,80.82,18.85,0.34,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-08,950234819,81.42,18.44,0.13,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-09,928108832,80.91,18.88,0.21,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-10,983080540,79.43,19.42,1.15,9,https://payments.report/data/banks/india-post-payments-bank.json
+india-post-payments-bank,India Post Payments Bank Limited,2026-11,942111979,80.31,19.44,0.26,9,https://payments.report/data/banks/india-post-payments-bank.json
+indian-bank,Indian Bank,2024-12,524930000,92.51,7.36,0.13,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-01,539830000,91.9,8.04,0.06,12,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-02,517210000,91.87,8.08,0.05,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-03,589500000,91.56,8.21,0.23,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-04,581430000,91.5,8.5,0.0,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-05,593720000,92.95,6.74,0.31,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-06,586640000,93.23,6.69,0.08,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-07,631570000,92.54,7.21,0.25,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-08,653870000,93.05,6.81,0.14,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-09,647090000,92.65,7.16,0.2,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-10,687320000,92.42,7.47,0.11,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-11,688170000,91.09,8.63,0.28,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2025-12,728780000,91.08,8.69,0.22,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-01,738420000,90.76,9.05,0.19,11,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-02,703410000,90.72,9.27,0.01,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-03,794119938,90.07,9.8,0.12,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-04,783670000,89.65,10.27,0.08,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-05,804650000,86.16,13.32,0.52,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-06,783258250,88.52,11.25,0.23,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-07,839975814,88.54,11.4,0.06,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-08,868942048,88.19,11.47,0.34,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-09,858459516,88.42,11.51,0.08,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-10,914757954,87.62,12.15,0.24,10,https://payments.report/data/banks/indian-bank.json
+indian-bank,Indian Bank,2026-11,882739263,85.84,14.07,0.08,10,https://payments.report/data/banks/indian-bank.json
+indian-overseas-bank,Indian Overseas Bank,2024-12,257210000,92.36,6.99,0.65,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-01,264200000,92.14,7.55,0.31,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-02,257530000,91.88,7.93,0.19,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-03,292320000,91.93,7.67,0.4,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-04,288120000,92.05,7.73,0.22,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-05,298900000,92.95,6.75,0.3,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-06,298470000,92.76,6.78,0.45,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-07,322830000,91.31,7.92,0.76,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-08,330150000,92.9,6.47,0.64,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-09,329040000,93.42,6.32,0.26,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-10,350560000,93.12,6.82,0.07,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-11,353990000,91.16,6.79,2.05,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2025-12,373860000,91.34,7.65,1.01,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-01,383180000,91.59,8.2,0.21,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-02,369120000,91.71,8.19,0.09,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-03,417722311,91.53,8.45,0.02,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-04,412910000,91.14,8.76,0.1,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-05,437450000,90.73,9.25,0.02,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-06,439767863,89.55,9.42,1.03,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-07,466803121,90.18,9.74,0.08,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-08,483833034,90.29,9.65,0.06,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-09,483165383,89.84,9.93,0.24,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-10,515522201,89.35,10.58,0.07,14,https://payments.report/data/banks/indian-overseas-bank.json
+indian-overseas-bank,Indian Overseas Bank,2026-11,503350271,89.42,10.57,0.0,14,https://payments.report/data/banks/indian-overseas-bank.json
+indusind-bank,Indusind Bank Ltd.,2024-12,185780000,88.29,11.53,0.18,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-01,191690000,87.62,12.19,0.19,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-02,180680000,87.51,12.12,0.37,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-03,203780000,87.95,12.02,0.03,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-04,199260000,88.17,11.74,0.1,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-05,203190000,90.35,9.48,0.16,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-06,196570000,89.94,9.41,0.64,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-07,211200000,89.96,9.93,0.1,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-08,216950000,90.15,9.59,0.26,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-09,213900000,89.6,10.1,0.3,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-10,225190000,88.93,10.76,0.31,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-11,218340000,87.95,11.3,0.74,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2025-12,232460000,87.6,12.15,0.25,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-01,237560000,87.16,12.68,0.16,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-02,222250000,86.77,12.92,0.3,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-03,249913647,86.24,13.59,0.17,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-04,248080000,85.99,13.9,0.11,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-05,258240000,85.37,14.55,0.08,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-06,254499490,85.11,14.82,0.07,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-07,267270229,84.68,14.93,0.39,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-08,275943604,84.64,15.02,0.34,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-09,274072084,84.59,15.09,0.32,19,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-10,295091876,84.11,15.26,0.63,20,https://payments.report/data/banks/indusind-bank.json
+indusind-bank,Indusind Bank Ltd.,2026-11,291726684,84.42,15.33,0.25,19,https://payments.report/data/banks/indusind-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2024-12,81640000,90.33,5.78,3.89,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-01,82350000,93.48,6.31,0.21,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-02,80460000,91.31,6.33,2.36,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-03,88860000,92.45,6.41,1.14,27,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-04,94270000,92.37,6.58,1.05,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-05,96680000,92.37,6.45,1.18,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-06,97270000,93.34,5.92,0.73,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-07,106400000,88.64,5.56,5.79,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-08,99010000,93.01,5.82,1.17,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-09,94620000,93.33,6.2,0.47,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-10,103760000,92.63,6.05,1.32,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-11,102210000,92.45,6.32,1.23,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2025-12,107490000,92.54,6.96,0.5,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-01,105460000,91.98,7.71,0.31,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-02,99710000,92.09,7.77,0.14,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-03,108126873,91.55,8.2,0.25,27,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-04,116590000,92.08,7.88,0.04,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-05,126890000,92.45,7.5,0.05,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-06,121646223,91.93,7.97,0.1,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-07,129458828,92.09,7.72,0.19,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-08,134160522,92.34,7.57,0.08,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-09,130950514,92.36,7.5,0.14,26,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-10,135339767,91.94,7.83,0.23,27,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jammu-and-kashmir-bank,The Jammu & Kashmir Bank Limited,2026-11,131622981,92.07,7.75,0.18,27,https://payments.report/data/banks/jammu-and-kashmir-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2024-12,33990000,87.33,11.83,0.83,36,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-01,38840000,86.01,12.36,1.63,36,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-02,39600000,86.44,12.94,0.62,36,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-03,48730000,78.72,14.05,7.23,35,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-04,49430000,79.3,20.13,0.58,35,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-05,52130000,83.89,15.36,0.74,35,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-06,52130000,85.91,13.08,1.01,35,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-07,58030000,86.07,12.54,1.39,31,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-08,61010000,84.15,12.3,3.55,31,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-09,63710000,86.3,13.0,0.7,31,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-10,71170000,85.77,13.86,0.37,31,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-11,75810000,82.97,15.06,1.97,31,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2025-12,85370000,80.99,16.26,2.75,29,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-01,90120000,82.46,16.83,0.71,29,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-02,89080000,82.14,17.58,0.28,29,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-03,101966808,80.8,18.89,0.3,29,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-04,102390000,80.65,18.91,0.45,28,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-05,106770000,80.78,19.07,0.14,28,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-06,102763837,78.3,21.57,0.14,28,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-07,104708890,75.73,24.17,0.1,29,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-08,101649976,78.02,21.64,0.34,32,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-09,97534199,78.62,21.19,0.2,32,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-10,102089803,77.95,21.79,0.26,32,https://payments.report/data/banks/jio-payments-bank.json
+jio-payments-bank,Jio Payments Bank Ltd,2026-11,96174862,76.97,22.59,0.44,32,https://payments.report/data/banks/jio-payments-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2024-12,132760000,92.27,7.65,0.08,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-01,136620000,90.2,9.67,0.14,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-02,127010000,90.88,8.65,0.47,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-03,144190000,90.64,8.75,0.61,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-04,137300000,89.51,9.22,1.27,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-05,140770000,92.33,7.45,0.21,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-06,138500000,92.41,7.34,0.25,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-07,140620000,92.18,7.41,0.41,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-08,142000000,92.82,7.11,0.07,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-09,141240000,92.61,7.22,0.16,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-10,147340000,92.27,7.53,0.2,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-11,147880000,92.2,7.66,0.13,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2025-12,158040000,91.61,8.24,0.15,23,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-01,155900000,90.67,9.09,0.24,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-02,145720000,90.8,8.86,0.34,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-03,163574757,90.6,9.2,0.21,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-04,161940000,90.54,9.39,0.07,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-05,167310000,90.05,9.74,0.21,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-06,162679894,90.01,9.93,0.05,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-07,168237518,89.28,10.54,0.18,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-08,171821945,89.3,10.56,0.14,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-09,168357327,89.9,10.08,0.03,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-10,176364451,89.42,10.53,0.05,25,https://payments.report/data/banks/karnataka-bank.json
+karnataka-bank,Karnataka Bank Ltd.,2026-11,171885115,89.23,10.72,0.06,24,https://payments.report/data/banks/karnataka-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2024-12,32820000,86.77,8.87,4.36,39,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-01,33430000,86.15,9.39,4.46,38,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-02,31050000,88.53,10.15,1.32,39,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-03,36000000,88.58,10.27,1.16,39,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-04,34520000,86.08,11.12,2.8,41,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-05,34590000,89.38,9.26,1.36,42,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-06,34240000,88.11,9.33,2.56,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-07,34960000,89.09,10.03,0.88,42,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-08,34890000,88.91,9.83,1.26,42,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-09,31170000,83.04,11.11,5.85,46,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-10,44830000,83.94,12.24,3.82,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-11,48120000,87.01,10.7,2.29,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2025-12,53940000,88.85,10.88,0.27,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-01,55870000,87.39,11.59,1.02,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-02,53130000,87.04,11.51,1.45,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-03,61013300,88.01,10.86,1.14,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-04,61400000,85.98,11.44,2.58,39,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-05,63580000,86.81,11.5,1.69,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-06,62315760,87.17,11.42,1.42,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-07,65726068,87.53,12.06,0.41,41,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-08,67330569,87.91,11.86,0.23,41,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-09,66496332,87.71,11.96,0.34,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-10,71136193,87.66,12.16,0.19,40,https://payments.report/data/banks/karnataka-gramin-bank.json
+karnataka-gramin-bank,Karnataka Gramin Bank,2026-11,71541421,87.8,11.88,0.32,39,https://payments.report/data/banks/karnataka-gramin-bank.json
+karur-vysya-bank,Karur Vysya Bank,2024-12,83140000,92.16,7.44,0.39,25,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-01,84100000,92.02,7.64,0.34,25,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-02,80650000,91.79,7.87,0.34,25,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-03,90860000,91.97,7.76,0.27,25,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-04,87890000,92.36,7.44,0.2,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-05,90610000,93.23,6.62,0.14,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-06,89990000,93.12,6.59,0.29,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-07,95010000,92.55,6.64,0.81,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-08,95130000,92.9,6.51,0.59,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-09,92710000,92.73,6.88,0.4,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-10,95190000,92.21,7.4,0.38,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-11,95460000,92.91,6.97,0.12,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2025-12,102370000,92.51,7.37,0.12,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-01,101300000,92.31,7.55,0.13,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-02,96540000,92.17,7.69,0.14,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-03,108146312,91.4,8.32,0.29,26,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-04,104460000,92.28,7.53,0.2,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-05,109010000,92.42,7.4,0.18,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-06,108754420,92.38,7.46,0.16,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-07,115216589,92.32,7.51,0.17,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-08,117080579,92.19,7.61,0.2,27,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-09,114587000,91.76,7.83,0.41,28,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-10,119655397,91.48,8.34,0.18,29,https://payments.report/data/banks/karur-vysya-bank.json
+karur-vysya-bank,Karur Vysya Bank,2026-11,115035085,91.27,8.52,0.21,29,https://payments.report/data/banks/karur-vysya-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2024-12,41210000,88.28,6.77,4.95,35,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-01,41850000,91.6,7.39,1.01,35,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-02,39960000,92.08,7.29,0.63,35,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-03,43540000,91.33,7.35,1.32,36,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-04,41930000,91.12,7.68,1.2,37,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-05,44180000,91.81,7.17,1.02,37,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-06,43300000,91.63,6.78,1.58,37,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-07,46930000,91.33,7.04,1.64,37,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-08,50920000,90.77,6.54,2.69,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-09,49940000,87.81,6.32,5.88,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-10,51970000,91.01,6.91,2.08,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-11,52130000,92.25,6.96,0.78,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2025-12,55200000,92.26,7.43,0.31,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-01,57000000,92.43,7.27,0.3,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-02,52110000,92.54,7.17,0.3,41,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-03,58842086,93.23,6.54,0.23,41,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-04,57670000,92.76,6.84,0.41,41,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-05,61290000,92.72,6.98,0.3,41,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-06,61202177,91.97,7.1,0.92,41,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-07,65992002,92.44,7.31,0.25,40,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-08,68614167,91.87,7.29,0.84,39,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-09,69062005,92.35,7.3,0.36,39,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-10,73597573,91.89,7.55,0.56,38,https://payments.report/data/banks/kerala-gramin-bank.json
+kerala-gramin-bank,Kerala Gramin Bank,2026-11,73243008,91.59,7.55,0.86,37,https://payments.report/data/banks/kerala-gramin-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2024-12,872070000,90.25,9.7,0.05,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-01,889410000,89.73,10.22,0.06,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-02,838100000,89.58,10.23,0.19,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-03,938600000,89.78,10.19,0.02,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-04,917250000,90.42,9.58,0.0,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-05,927500000,92.4,7.51,0.09,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-06,906500000,92.48,7.49,0.04,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-07,960380000,92.29,7.69,0.02,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-08,978170000,92.39,7.47,0.13,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-09,965850000,92.3,7.6,0.1,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-10,1031110000,92.04,7.93,0.03,6,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-11,1010550000,91.41,8.21,0.38,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2025-12,1075990000,90.79,9.19,0.01,8,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-01,1091420000,90.27,9.73,0.0,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-02,1020920000,90.24,9.76,0.0,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-03,1134211160,89.71,10.15,0.14,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-04,1123840000,89.68,10.31,0.01,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-05,1164230000,89.3,10.7,0.01,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-06,1134437025,88.99,11.0,0.01,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-07,1173985567,88.69,11.27,0.03,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-08,1213960245,88.72,11.26,0.02,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-09,1198335961,88.44,11.2,0.36,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-10,1279011916,88.37,11.62,0.02,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+kotak-mahindra-bank,Kotak Mahindra Bank,2026-11,1224959320,88.16,11.76,0.07,7,https://payments.report/data/banks/kotak-mahindra-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2024-12,29540000,84.9,12.07,3.03,43,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-01,31620000,86.2,12.11,1.69,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-02,30500000,86.01,11.99,2.01,42,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-03,35590000,86.14,12.37,1.5,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-04,35660000,84.44,12.84,2.73,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-05,35090000,86.13,12.35,1.52,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-06,34010000,86.29,12.86,0.85,41,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-07,37370000,84.63,13.82,1.56,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-08,38080000,83.77,13.79,2.44,40,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-09,30470000,83.19,13.69,3.12,47,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-10,37140000,85.22,13.29,1.49,42,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-11,37470000,85.79,13.44,0.76,43,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2025-12,39270000,84.54,13.94,1.52,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-01,41150000,83.7,14.61,1.69,43,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-02,38340000,83.03,15.54,1.43,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-03,44506841,81.31,15.23,3.46,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-04,44540000,83.24,15.59,1.17,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-05,46280000,83.38,15.54,1.08,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-06,44474940,81.9,15.1,3.0,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-07,44747514,82.98,15.52,1.5,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-08,45874636,84.4,14.36,1.23,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-09,45423786,84.57,14.24,1.19,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-10,49508382,84.8,14.19,1.01,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+maharashtra-gramin-bank,Maharashtra Gramin Bank,2026-11,47581529,85.11,13.71,1.18,44,https://payments.report/data/banks/maharashtra-gramin-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2024-12,28190000,85.11,13.49,1.4,46,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-01,29280000,74.94,20.06,5.0,45,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-02,30800000,68.39,15.91,15.71,40,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-03,34890000,69.2,19.22,11.58,42,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-04,33140000,78.01,20.66,1.32,43,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-05,35020000,84.06,15.48,0.45,41,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-06,38690000,85.05,14.21,0.74,39,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-07,45700000,84.88,14.23,0.89,38,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-08,51330000,85.08,13.62,1.3,37,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-09,50720000,83.8,14.81,1.4,37,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-10,58080000,82.56,17.11,0.33,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-11,58750000,81.88,17.43,0.69,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2025-12,67060000,79.15,18.67,2.19,33,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-01,72220000,77.96,20.24,1.8,32,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-02,68120000,74.79,20.33,4.88,33,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-03,78590599,75.74,22.63,1.63,33,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-04,80350000,73.05,23.28,3.67,33,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-05,84080000,73.85,25.77,0.39,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-06,81773522,75.17,23.96,0.87,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-07,86463984,74.94,24.53,0.53,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-08,85056548,75.87,22.96,1.17,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-09,78758256,77.7,21.2,1.1,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-10,81393713,78.67,21.12,0.2,34,https://payments.report/data/banks/nsdl-payments-bank.json
+nsdl-payments-bank,NSDL Payments Bank Limited,2026-11,78016346,78.56,21.0,0.44,36,https://payments.report/data/banks/nsdl-payments-bank.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-01,24650000,99.95,0.05,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-04,29230000,100.0,0.0,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-05,29580000,100.0,0.0,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-06,27630930,100.0,0.0,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-07,28816110,100.0,0.0,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-08,30040117,100.0,0.0,0.0,50,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-09,31853513,100.0,0.0,0.0,49,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-10,35651842,100.0,0.0,0.0,47,https://payments.report/data/banks/one-mobikwik-systems.json
+one-mobikwik-systems,One Mobikwik Systems Limited,2026-11,33910984,100.0,0.0,0.0,48,https://payments.report/data/banks/one-mobikwik-systems.json
+punjab-and-sind-bank,Punjab And Sind Bank,2024-12,49270000,90.85,8.92,0.23,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-01,50260000,90.33,9.39,0.28,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-02,48340000,89.73,9.68,0.59,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-03,55660000,89.85,9.52,0.63,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-04,54500000,90.17,9.36,0.47,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-05,56710000,91.83,7.64,0.53,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-06,55070000,91.18,7.76,1.06,31,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-07,57190000,90.96,8.17,0.87,32,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-08,59040000,90.64,8.5,0.86,32,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-09,59040000,90.1,8.39,1.51,32,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-10,61440000,86.2,8.82,4.98,32,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-11,59840000,90.13,9.04,0.83,33,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2025-12,62970000,87.64,10.95,1.41,34,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-01,63670000,88.21,11.08,0.71,33,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-02,61260000,88.17,11.57,0.26,34,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-03,69581024,87.47,12.25,0.28,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-04,69040000,87.12,12.59,0.29,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-05,73480000,87.01,12.63,0.37,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-06,72312750,84.08,12.81,3.11,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-07,74633656,86.27,13.24,0.49,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-08,76938847,85.18,12.88,1.95,36,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-09,76787726,84.82,13.32,1.86,36,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-10,81132077,85.37,13.72,0.92,36,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-and-sind-bank,Punjab And Sind Bank,2026-11,78782535,84.26,14.73,1.01,35,https://payments.report/data/banks/punjab-and-sind-bank.json
+punjab-national-bank,Punjab National Bank,2024-12,954150000,89.81,9.28,0.91,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-01,976620000,89.56,10.31,0.13,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-02,925010000,89.74,10.12,0.14,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-03,1043060000,90.22,9.45,0.33,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-04,1033600000,90.9,8.74,0.36,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-05,1068010000,92.6,7.2,0.2,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-06,1053000000,92.38,7.59,0.02,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-07,1106800000,91.41,8.39,0.19,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-08,1131310000,91.2,8.61,0.19,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-09,1118170000,89.93,9.93,0.14,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-10,1156340000,90.06,9.73,0.21,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-11,1130680000,90.3,9.43,0.28,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2025-12,1206230000,89.29,10.15,0.56,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-01,1222890000,88.58,10.88,0.54,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-02,1150140000,88.49,10.9,0.61,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-03,1301504004,88.51,11.35,0.13,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-04,1315380000,88.57,11.11,0.32,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-05,1397830000,88.6,10.54,0.87,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-06,1386963490,88.52,10.64,0.85,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-07,1470120376,88.2,11.1,0.7,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-08,1539539118,88.81,11.08,0.11,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-09,1531682043,89.08,10.86,0.06,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-10,1626995261,87.92,11.9,0.18,5,https://payments.report/data/banks/punjab-national-bank.json
+punjab-national-bank,Punjab National Bank,2026-11,1567422750,87.5,11.91,0.59,5,https://payments.report/data/banks/punjab-national-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2024-12,29430000,85.89,12.33,1.79,44,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-01,31820000,81.68,12.9,5.43,39,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-02,30740000,80.12,14.29,5.59,41,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-03,34540000,80.78,17.51,1.71,43,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-04,33470000,82.68,17.01,0.31,42,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-05,32880000,86.88,12.5,0.62,43,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-06,33300000,86.73,11.81,1.47,42,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-07,36150000,85.28,12.34,2.38,41,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-08,32730000,85.57,11.74,2.69,43,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2025-09,42780000,86.27,11.97,1.76,41,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-01,57400000,84.87,13.13,1.99,37,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-02,56220000,84.8,13.35,1.86,39,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-03,64159242,84.83,14.49,0.68,38,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-04,65750000,79.61,14.36,6.03,36,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-05,67910000,84.03,15.26,0.71,36,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-06,69816263,83.28,15.2,1.52,36,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-07,74239417,79.34,15.03,5.63,36,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-08,78463399,83.38,15.44,1.18,35,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-09,77626901,83.28,15.88,0.85,35,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-10,81358230,82.65,16.58,0.77,35,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+rajasthan-marudhara-gramin-bank,Rajasthan Marudhara Gramin Bank,2026-11,78938169,83.17,16.35,0.48,34,https://payments.report/data/banks/rajasthan-marudhara-gramin-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2024-12,28070000,93.6,6.03,0.37,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-01,28320000,93.24,6.42,0.34,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-02,26380000,93.24,6.16,0.61,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-03,29580000,93.49,6.01,0.5,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-04,28810000,94.13,5.86,0.0,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-05,28720000,95.09,4.88,0.04,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-06,28210000,94.61,5.3,0.08,48,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-07,29630000,94.75,5.11,0.15,48,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-08,30020000,94.06,4.57,1.37,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-09,29270000,94.81,4.68,0.51,50,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-10,32190000,94.7,4.7,0.59,45,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-11,31180000,94.43,5.13,0.44,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2025-12,33090000,94.17,5.28,0.56,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-01,33060000,94.18,5.56,0.27,45,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-02,30910000,94.12,5.51,0.37,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-03,34678963,93.65,5.83,0.52,47,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-04,34240000,93.48,5.89,0.63,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-05,35290000,92.46,6.54,1.0,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-06,34506332,92.58,6.34,1.08,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-07,34528678,92.66,6.7,0.64,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-08,36432795,92.75,6.78,0.47,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-09,35786855,93.0,6.64,0.36,46,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-10,39348977,91.61,7.93,0.46,45,https://payments.report/data/banks/saraswat-bank.json
+saraswat-bank,Saraswat Co-Operative Bank,2026-11,37418600,92.44,7.07,0.49,45,https://payments.report/data/banks/saraswat-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2024-12,21420000,89.43,6.11,4.46,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-01,21260000,94.63,4.63,0.73,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-02,20730000,92.58,4.52,2.9,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-03,23930000,93.63,4.59,1.77,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-04,23950000,93.23,5.04,1.73,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-05,26070000,90.17,6.96,2.87,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-06,24990000,94.6,4.55,0.84,49,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-07,26280000,94.29,4.7,1.01,49,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-08,26500000,92.03,4.46,3.51,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-10,27740000,92.99,6.01,1.0,49,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-11,26580000,92.15,7.47,0.39,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2025-12,27780000,91.17,6.97,1.87,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-01,27490000,91.0,7.91,1.1,49,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-02,26060000,89.86,7.47,2.66,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-03,29016991,91.15,8.65,0.2,50,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-05,32850000,84.69,14.23,1.08,47,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-06,30988179,88.74,9.62,1.64,48,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-07,32554147,87.84,11.89,0.27,48,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-08,33228492,87.53,11.79,0.68,47,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-09,33045689,87.44,12.04,0.53,47,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-10,34843519,86.42,12.97,0.61,48,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+sarva-haryana-gramin-bank,Sarva Haryana Gramin Bank,2026-11,34089103,84.14,14.55,1.31,47,https://payments.report/data/banks/sarva-haryana-gramin-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2025-10,34080000,95.78,3.89,0.33,44,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2025-11,40670000,95.52,4.28,0.2,42,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2025-12,48390000,95.36,4.51,0.12,41,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-01,56480000,95.04,4.84,0.11,39,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-02,60710000,95.03,4.97,0.0,35,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-03,70167809,93.96,5.77,0.27,34,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-04,76910000,94.23,5.67,0.1,34,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-05,85940000,94.0,5.93,0.07,32,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-07,99923222,94.09,5.8,0.11,32,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-08,111853209,94.25,5.72,0.03,28,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-09,119568746,94.61,5.36,0.03,27,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-10,136259517,94.44,5.47,0.09,26,https://payments.report/data/banks/slice-small-finance-bank.json
+slice-small-finance-bank,slice Small Finance Bank Limited,2026-11,138400359,94.23,5.74,0.02,26,https://payments.report/data/banks/slice-small-finance-bank.json
+south-indian-bank,The South Indian Bank Limited,2024-12,66900000,94.45,5.46,0.09,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-01,67760000,94.1,5.64,0.26,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-02,63830000,93.57,5.83,0.6,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-03,70220000,93.88,6.04,0.08,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-04,66920000,94.08,5.91,0.01,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-05,69840000,94.78,5.11,0.11,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-06,68490000,94.67,5.13,0.19,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-07,72870000,94.68,5.08,0.24,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-08,76060000,95.03,4.73,0.24,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-09,73960000,94.74,4.96,0.3,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-10,76870000,94.75,5.19,0.06,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-11,77110000,94.27,5.49,0.24,30,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2025-12,81380000,94.38,5.58,0.04,31,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-01,81990000,94.32,5.63,0.06,31,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-02,75830000,94.11,5.84,0.06,31,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-03,84239918,93.51,6.28,0.21,32,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-04,81230000,93.59,6.27,0.14,32,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-05,85440000,93.16,6.45,0.39,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-06,84023399,93.25,6.67,0.08,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-07,89367662,92.65,7.25,0.1,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-08,91450743,92.98,6.84,0.18,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-09,90787833,92.91,7.04,0.05,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-10,93761276,92.4,7.48,0.12,33,https://payments.report/data/banks/south-indian-bank.json
+south-indian-bank,The South Indian Bank Limited,2026-11,91860719,92.47,7.4,0.12,33,https://payments.report/data/banks/south-indian-bank.json
+state-bank-of-india,State Bank of India,2024-12,4540130000,92.94,6.58,0.48,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-01,4664490000,91.22,7.93,0.84,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-02,4400890000,92.13,7.53,0.34,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-03,4956070000,92.01,7.09,0.9,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-04,4850520000,91.83,7.42,0.75,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-05,4972910000,93.87,5.88,0.25,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-06,4917290000,93.64,5.82,0.54,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-07,5214740000,93.22,6.17,0.61,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-08,5368740000,93.66,5.92,0.42,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-09,5275120000,93.04,6.32,0.64,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-10,5531270000,92.89,6.56,0.55,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-11,5514060000,92.79,6.92,0.29,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2025-12,5833740000,91.89,7.54,0.57,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-01,5855790000,92.07,7.61,0.32,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-02,5518020000,92.24,7.73,0.04,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-03,6262102776,91.97,7.87,0.16,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-04,6183110000,91.57,8.25,0.17,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-05,6439490000,91.18,8.65,0.17,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-06,6316413161,91.07,8.68,0.24,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-07,6622022189,90.29,9.02,0.68,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-08,6845842221,90.78,9.11,0.1,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-09,6734080234,90.34,9.28,0.38,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-10,7160288209,89.18,9.72,1.09,1,https://payments.report/data/banks/state-bank-of-india.json
+state-bank-of-india,State Bank of India,2026-11,6938035132,89.81,9.92,0.27,1,https://payments.report/data/banks/state-bank-of-india.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2024-12,46510000,92.08,7.65,0.27,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-01,47410000,91.51,8.31,0.18,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-02,45820000,91.37,8.13,0.5,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-03,51920000,91.34,8.14,0.52,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-04,50570000,91.59,8.27,0.14,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-05,52510000,92.78,7.05,0.17,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-06,52320000,93.04,6.81,0.15,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-07,55910000,91.44,7.29,1.27,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-08,55860000,92.16,6.56,1.28,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-09,55190000,92.93,6.8,0.28,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-10,57590000,92.63,6.98,0.39,36,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-11,57690000,92.37,7.18,0.45,36,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2025-12,62470000,91.74,7.44,0.83,35,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-01,61690000,92.17,7.74,0.09,34,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-02,59480000,91.34,7.97,0.7,36,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-03,66815381,91.41,8.05,0.54,36,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-04,64040000,91.45,8.25,0.3,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-05,67330000,90.84,8.44,0.72,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-06,67914355,90.39,8.49,1.12,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-07,71616039,90.32,8.67,1.01,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-08,72541164,90.91,8.73,0.36,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-09,71872633,90.74,9.15,0.11,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-10,74640085,89.98,9.63,0.39,37,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+tamilnad-mercantile-bank,Tamilnad Mercantile Bank Limited,2026-11,71875407,89.56,9.6,0.84,38,https://payments.report/data/banks/tamilnad-mercantile-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-01,26640000,79.06,15.81,5.13,48,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-02,31210000,83.85,12.35,3.81,38,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-03,37030000,83.67,12.91,3.42,38,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-04,36070000,85.88,12.91,1.21,39,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-05,37790000,88.89,10.41,0.7,38,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-06,41110000,87.07,10.14,2.79,38,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-07,40360000,88.11,10.35,1.54,39,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-08,40420000,88.02,9.51,2.47,39,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-09,39870000,88.26,9.3,2.44,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-10,42490000,87.93,10.0,2.07,41,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-11,44510000,88.25,10.18,1.57,41,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2025-12,47720000,88.63,10.65,0.71,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-01,48680000,86.99,10.66,2.34,41,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-02,45120000,86.99,11.67,1.33,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-03,52643984,86.27,11.89,1.84,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-04,53210000,85.61,11.3,3.09,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-05,54810000,86.71,11.72,1.57,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-06,57896414,79.86,14.07,6.07,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-07,60035447,81.18,15.02,3.8,42,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-08,56382922,87.03,12.4,0.57,43,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-09,54767675,87.14,12.63,0.23,43,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-10,57863964,85.57,13.04,1.39,43,https://payments.report/data/banks/telangana-grameena-bank.json
+telangana-grameena-bank,Telangana Grameena Bank,2026-11,57776736,86.84,12.74,0.43,43,https://payments.report/data/banks/telangana-grameena-bank.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2024-12,75470000,100.0,0.0,0.0,28,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-01,78710000,100.0,0.0,0.0,27,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-02,76790000,100.0,0.0,0.0,27,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-03,89610000,100.0,0.0,0.0,26,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-04,99590000,100.0,0.0,0.0,25,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-05,110060000,100.0,0.0,0.0,25,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-06,112440000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-07,124550000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-08,134920000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-09,139130000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-10,145040000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-11,148710000,100.0,0.0,0.0,23,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2025-12,157890000,100.0,0.0,0.0,24,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-01,159920000,100.0,0.0,0.0,23,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-02,147620000,100.0,0.0,0.0,23,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-03,166670124,100.0,0.0,0.0,23,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-04,180330000,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-05,194300000,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-06,192352937,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-07,202881109,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-08,219489392,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-09,224052983,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-10,245020556,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+tri-o-tech-solutions-private,Tri O Tech Solutions Private Limited,2026-11,239045220,100.0,0.0,0.0,22,https://payments.report/data/banks/tri-o-tech-solutions-private.json
+uco-bank,UCO Bank,2024-12,225350000,91.63,8.24,0.12,17,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-01,231830000,90.85,8.99,0.16,17,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-02,222510000,90.4,9.22,0.38,17,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-03,254760000,89.86,10.05,0.09,17,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-04,252890000,89.27,10.4,0.33,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-05,259360000,91.65,8.2,0.15,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-06,254420000,91.81,7.78,0.41,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-07,273670000,91.41,8.42,0.18,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-08,283930000,91.7,7.93,0.37,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-09,281680000,90.75,8.47,0.79,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-10,296040000,90.21,9.46,0.33,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-11,293380000,89.8,10.11,0.09,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2025-12,311190000,89.39,10.46,0.15,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-01,316570000,88.67,11.31,0.02,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-02,298320000,87.95,11.84,0.21,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-03,335656403,87.36,12.56,0.08,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-04,329070000,86.58,13.27,0.15,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-05,343090000,87.65,12.29,0.06,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-06,341950963,87.57,12.34,0.09,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-07,359225624,87.06,12.86,0.09,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-08,373505414,87.38,12.49,0.14,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-09,368980000,87.24,12.72,0.04,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-10,389171316,86.97,13.0,0.03,16,https://payments.report/data/banks/uco-bank.json
+uco-bank,UCO Bank,2026-11,379036893,86.64,13.28,0.08,16,https://payments.report/data/banks/uco-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2024-12,48390000,94.34,4.94,0.72,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-01,49300000,94.68,4.95,0.38,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-02,46360000,94.56,5.35,0.1,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-03,53090000,93.11,6.29,0.6,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-04,51600000,91.96,7.09,0.94,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-05,52910000,93.19,6.62,0.19,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-06,52390000,91.45,8.25,0.3,33,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-07,54990000,89.92,8.92,1.16,35,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-08,54770000,90.46,8.26,1.28,35,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-09,53830000,91.01,8.54,0.45,36,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-10,56360000,90.2,9.18,0.62,37,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-11,55380000,90.12,9.66,0.22,37,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2025-12,59730000,88.34,11.5,0.16,37,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-01,60330000,88.73,11.11,0.16,35,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-02,57230000,87.98,11.95,0.07,37,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-03,64244134,87.46,12.29,0.25,37,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-04,63650000,86.48,12.78,0.75,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-05,66550000,86.03,13.73,0.23,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-06,65265549,86.18,13.51,0.31,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-07,68946963,85.65,14.01,0.33,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-08,70348319,85.77,14.02,0.21,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-09,69186358,85.63,14.17,0.19,38,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-10,73192122,85.04,14.7,0.26,39,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+ujjivan-small-finance-bank,Ujjivan Small Finance Bank Limited,2026-11,71193583,84.47,14.97,0.56,40,https://payments.report/data/banks/ujjivan-small-finance-bank.json
+union-bank-of-india,Union Bank of India,2024-12,1070690000,91.91,7.96,0.13,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-01,1086260000,91.25,8.07,0.68,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-02,1035240000,91.72,8.05,0.22,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-03,1173280000,91.58,8.36,0.06,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-04,1139950000,91.34,8.18,0.47,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-05,1168190000,93.2,6.72,0.09,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-06,1144760000,92.95,6.94,0.11,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-07,1200250000,92.81,6.98,0.2,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-08,1233200000,92.23,7.02,0.75,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-09,1215120000,92.8,7.15,0.05,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-10,1282390000,92.53,7.43,0.04,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-11,1274780000,91.99,7.88,0.14,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2025-12,1346980000,90.75,8.66,0.58,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-01,1353050000,91.03,8.72,0.24,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-02,1285210000,91.21,8.79,0.01,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-03,1451370474,90.62,9.17,0.2,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-04,1447900000,90.79,9.21,0.0,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-05,1508820000,90.47,9.52,0.01,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-06,1482256692,90.03,9.86,0.12,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-07,1544225883,89.6,10.39,0.01,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-08,1601832921,89.49,10.32,0.2,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-09,1563796043,88.34,11.34,0.32,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-10,1657481218,88.69,10.97,0.34,4,https://payments.report/data/banks/union-bank-of-india.json
+union-bank-of-india,Union Bank of India,2026-11,1625972916,88.86,10.9,0.23,4,https://payments.report/data/banks/union-bank-of-india.json
+yes-bank,Yes Bank Ltd.,2024-12,167840000,83.65,15.97,0.37,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-01,168500000,84.22,15.59,0.19,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-02,150130000,86.99,12.77,0.23,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-03,167370000,88.24,11.65,0.11,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-04,168800000,89.21,10.76,0.03,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-05,175350000,92.04,7.87,0.09,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-06,180350000,92.55,7.37,0.08,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-07,203240000,92.22,7.68,0.11,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-08,177660000,91.49,8.37,0.15,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-09,163150000,90.69,9.17,0.14,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-10,189910000,91.86,8.05,0.09,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-11,175690000,90.99,8.83,0.17,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2025-12,182310000,90.49,9.39,0.12,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-01,172580000,91.14,8.8,0.06,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-02,154270000,90.79,9.15,0.06,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-03,167375758,90.42,9.41,0.17,22,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-04,169520000,91.08,8.75,0.17,23,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-05,175620000,92.12,7.75,0.13,23,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-06,169876175,91.98,7.85,0.17,23,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-07,178473671,91.91,7.95,0.14,23,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-08,178173167,92.02,7.88,0.1,24,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-09,175495446,92.1,7.78,0.12,24,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-10,189675426,92.22,7.68,0.1,24,https://payments.report/data/banks/yes-bank.json
+yes-bank,Yes Bank Ltd.,2026-11,175920194,91.91,7.98,0.11,23,https://payments.report/data/banks/yes-bank.json
