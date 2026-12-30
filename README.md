@@ -12,6 +12,8 @@ An India payments operations case study. A high percentage of technical failures
 
 ## Findings
 
+A basis point (bp) equals 0.01 percentage points.
+
 Historical quantitative findings removed pending redistribution-rights verification.
 
 ## Data and limitations
