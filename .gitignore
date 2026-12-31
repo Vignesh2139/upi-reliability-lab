@@ -2,3 +2,12 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .venv/
+node_modules/
+.env*
+*.db
+*.sqlite*
+*.csv
+!examples/sample.csv
+/data/
+/private/
+OPEN_DASHBOARD.html
