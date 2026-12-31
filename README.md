@@ -34,7 +34,7 @@ A small [fictional CSV example](examples/sample.csv) is available for import pra
 | Scenario | The estimated number of technical declines avoided at a chosen relative reduction, assuming unchanged attempts |
 | Data | Monthly coverage, missing observations, validation flags and CSV templates |
 
-Filter the eligible banks by monthly payment volume, switch between light and dark themes, export tables as CSV or use the browser's print dialog to save a report.
+Filter the eligible banks by monthly payment volume, switch between light and dark themes, export tables as CSV or use the browser's print dialog to save a report. When sharing an exported report, record the selected months, minimum-volume filter and whether the data is synthetic or imported.
 
 ### Bank comparison
 
