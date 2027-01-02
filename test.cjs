@@ -178,3 +178,16 @@ test('file handler accepts a template, recovers from empty scope and preserves d
     assert.doesNotMatch(nodes.get('content').innerHTML,/NaN|undefined|Infinity/);
   }
 });
+
+test('reordered and case-insensitive CSV headers preserve the bank-month values',()=>{
+  const csv=' Technical_Decline_Pct , Bank , Volume , Month , Bank_ID , Business_Decline_Pct , Approved_Pct , Extra\r\n'+
+    '2.5,"Example, Bank",8000,2026-04,fixture-01,5,92.5,ignored\r\n\r\n';
+  const db=readInput(csv), record=db.get(db.last,'fixture-01');
+  assert.equal(db.size,1);
+  assert.equal(iso(db.last),'2026-04');
+  assert.equal(record.name,'Example, Bank');
+  assert.equal(record.v,8000);
+  close(record.rate,2.5); close(record.approved,92.5); close(record.business,5);
+  close(record.count,200);
+  assert.throws(()=>readInput(csv.replace(' Extra',' BANK_ID')),/Column names must be unique/);
+});
